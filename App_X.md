@@ -7,7 +7,7 @@
 
 This file governs the status of the 19 LDA characters for each time of day in each viewable day.
 
-* Value1: Unclear. It appears to be a composite of Route, Day, and Time of Day.
+* Value1: Unclear. It appears to be a composite key consisting of Route, Day, and Time of Day.
 * Day: The Day of the record.
 * TimeOfDay: The time of day of the record. This can be 0 (Morning), 1 (Afternoon), or 2 (Night).
 * Route: The shorthand name of the route. Typically, it's written like, in regex: "[s|r]\d{2}_[0-9a-zA-Z]{1}_[0-0a-zA-Z]+"
