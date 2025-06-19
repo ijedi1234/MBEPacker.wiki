@@ -1,0 +1,1 @@
+I figure I might as well write down what I've learned of the mbe file structure in Hundred Line. It will certain save some time if you're trying to figure the files out yourself.
