@@ -1,6 +1,6 @@
-# Field
+## Field
 
-## Day Condition
+### Day Condition
 **Example: field_day_condition.json**
 
 This file governs the status of the 19 LDA characters for each time of day in each viewable day.
