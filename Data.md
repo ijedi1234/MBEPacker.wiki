@@ -1,0 +1,16 @@
+# Field
+
+## Day Condition
+**field_day_condition.json**
+
+* Value1: Unclear. It appears to be a composite of Route, Day, and Time of Day.
+* Day: The Day of the record.
+* TimeOfDay: The time of day of the record. This can be 0 (Morning), 1 (Afternoon), or 2 (Night).
+* Route: The shorthand name of the route. Typically, it's written like, in regex: "[s|r]\d{2}_[0-9a-zA-Z]{1}_[0-0a-zA-Z]+"
+* Value4: Unknown. It always comes up as 0, in my experience.
+* Status[CharacterName]: The status of the character in question.
+** 0 means the character wasn't encountered, or the character hasn't received an offer to join the team.
+** 1 means the character is in the team, and willing to fight.
+** 2 means the character is in the team, but unwilling to fight.
+** 3 means the character has gone missing.
+** 4 means the character is dead.
