@@ -1,7 +1,8 @@
 # Field
 
 ## Day Condition
-**field_day_condition.json**
+**Example: field_day_condition.json**
+This file governs the status of the 19 LDA characters for each time of day in each viewable day.
 
 * Value1: Unclear. It appears to be a composite of Route, Day, and Time of Day.
 * Day: The Day of the record.
