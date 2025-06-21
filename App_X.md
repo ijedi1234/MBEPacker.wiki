@@ -1,5 +1,25 @@
 # Data
 
+## Battle
+
+### Battle ID
+**Example: battle_id**
+
+This file lists the battles in the game, and attaches them to their lua script and details file.
+
+* ID (int): The battle ID.
+* Value2 (int): Unknown.
+* PlayerMovesFirst (boolean): If set to 1, the player acts first. Otherwise, the enemy does.
+* Value4 (int): Unknown
+* MbeFile (string): An mbe file giving battle details
+* LuaFile (string): A lua file supplying logic for the battle.
+* Value5 (int): Unknown
+* WinTextID (int): The ID of the victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* LoseTextID (int): The ID of the defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Value8-19: Unknown
+* BPGain (int): The amount of BP gained from completing this battle.
+* Value22-27: Unknown
+
 ## Event
 
 ### Event Info
