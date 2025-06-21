@@ -8,12 +8,12 @@
 This file lists the battles in the game, and attaches them to their lua script and details file.
 
 * ID (int): The battle ID.
-* Value2 (int): Unknown.
+* _Value2_ (int): Unknown.
 * PlayerMovesFirst (boolean): If set to 1, the player acts first. Otherwise, the enemy does.
-* Value4 (int): Unknown
+* _Value4_ (int): Unknown
 * MbeFile (string): An mbe file giving battle details
 * LuaFile (string): A lua file supplying logic for the battle.
-* Value5 (int): Unknown
+* _Value5_ (int): Unknown
 * Win1ID (int): The ID of the 1st victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
 * Lose1ID (int): The ID of the 1st defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
 * Win2ID (int): The ID of the 2nd victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
@@ -23,7 +23,8 @@ This file lists the battles in the game, and attaches them to their lua script a
 * Win4ID (int): The ID of the 4th victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
 * Lose4ID (int): The ID of the 4th defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
 * DontShowResults (boolean): If 0, show the results screen at the end. If 1, don't.
-* Value15-19: Unknown
+* _Value15_ (boolean): Unknown, but definitely a boolean.
+* Value16-19: Unknown
 * BPGain (int): The amount of BP gained from completing this battle.
 * ExplFlag (int): Unknown purpose, but it's set to 0 for Exploration battles, and 5 otherwise.
 * Value22-27: Unknown
