@@ -27,7 +27,9 @@ This file lists the battles in the game, and attaches them to their lua script a
 * Value16-19: Unknown
 * BPGain (int): The amount of BP gained from completing this battle.
 * ExplFlag (int): Unknown purpose, but it's set to 0 for Exploration battles, and 5 otherwise.
-* Value22-27: Unknown
+* _Value22_ (int): Unknown
+* AP: AP provided to the player each turn.
+* Value24-27: Unknown
 
 ## Event
 
