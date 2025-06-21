@@ -10,7 +10,7 @@ This file lists the lua files that the route is responsible for, and links them 
 * LuaFile: The lua file that describes a scene.
 * Value1: Unknown. It appears always to be 1.
 * MapID: The ID of the map the scene should begin on.
-* BGOverlay: The background overlay the scene should use.
+* BGOverlay: The background overlay the scene should use. Null if N/A.
 * DayConditionKey: A foreign key referring to a Field Day Condition entry.
 * Value4: Unknown. This value can be various values.
 * ProgSetFile: The event progress set file that adds additional information to this entry.
