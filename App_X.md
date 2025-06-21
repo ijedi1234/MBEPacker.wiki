@@ -18,6 +18,7 @@ This file lists the battles in the game, and attaches them to their lua script a
 * LoseTextID (int): The ID of the defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
 * Value8-19: Unknown
 * BPGain (int): The amount of BP gained from completing this battle.
+* ExplFlag (int): Unknown purpose, but it's set to 0 for Exploration battles, and 5 otherwise.
 * Value22-27: Unknown
 
 ## Event
