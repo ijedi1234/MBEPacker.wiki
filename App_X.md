@@ -8,11 +8,11 @@
 This file lists the lua files that the route is responsible for, and links them to certain critical information.
 
 * LuaFile (string): The lua file that describes a scene.
-* Value1 (int): Unknown. It appears always to be 1.
+* _Value1_ (int): Unknown. It appears always to be 1.
 * MapID (int): The ID of the map the scene should begin on.
 * BGOverlay (string): The background overlay the scene should use. Null if N/A.
 * DayConditionKey (int): A foreign key referring to a Field Day Condition entry. Refer to the wiki entry on Field Day Condition for more information.
-* Value4 (int): Unknown. This value can be various values.
+* _Value4_ (int): Unknown. This value can be various values.
 * ProgSetFile (string): The event progress set file that adds additional information to this entry.
 * ProgInfoFile (string): The event progress info file that adds additional information to this entry.
 * Day (int): The Day of the record.
@@ -33,7 +33,7 @@ This file governs the status of the 19 LDA characters for each time of day in ea
 * Day (int): The Day of the record.
 * TimeOfDay (int): The Time of Day of the record. This can be 0 (Morning), 1 (Afternoon), or 2 (Night).
 * Route (string): The shorthand name of the route. Typically, it's written like, in regex: "[s|r]\d{2}_[0-9a-zA-Z]{1}_[0-0a-zA-Z]+"
-* Value4 (int): Unknown. It always comes up as 0, in my experience.
+* _Value4_ (int): Unknown. It always comes up as 0, in my experience.
 * Status[CharacterName] (int): The status of the character in question.
 * * 0 means the character wasn't encountered, or the character hasn't received an offer to join the team.
 * * 1 means the character is in the team, and willing to fight.
