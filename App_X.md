@@ -22,7 +22,8 @@ This file lists the battles in the game, and attaches them to their lua script a
 * Lose3ID (int): The ID of the 3rd defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
 * Win4ID (int): The ID of the 4th victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
 * Lose4ID (int): The ID of the 4th defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
-* Value14-19: Unknown
+* DontShowResults (boolean): If 0, show the results screen at the end. If 1, don't.
+* Value15-19: Unknown
 * BPGain (int): The amount of BP gained from completing this battle.
 * ExplFlag (int): Unknown purpose, but it's set to 0 for Exploration battles, and 5 otherwise.
 * Value22-27: Unknown
