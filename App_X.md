@@ -7,9 +7,12 @@
 
 This file governs the status of the 19 LDA characters for each time of day in each viewable day.
 
-* Value1: Unclear. It appears to be a composite key consisting of Route, Day, and Time of Day.
+* Key: The composite key of the record. It is computed by concatenating the following:
+* * The integer representation of the Route as defined in event_route_define.lua
+* * The Day, with zeroes padded to the left to achieve a 3-character string.
+* * The Time of Day. It can be 00 (Morning), 10 (Afternoon), or 20 (Night).
 * Day: The Day of the record.
-* TimeOfDay: The time of day of the record. This can be 0 (Morning), 1 (Afternoon), or 2 (Night).
+* TimeOfDay: The Time of Day of the record. This can be 0 (Morning), 1 (Afternoon), or 2 (Night).
 * Route: The shorthand name of the route. Typically, it's written like, in regex: "[s|r]\d{2}_[0-9a-zA-Z]{1}_[0-0a-zA-Z]+"
 * Value4: Unknown. It always comes up as 0, in my experience.
 * Status[CharacterName]: The status of the character in question.
