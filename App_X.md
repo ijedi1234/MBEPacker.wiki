@@ -29,7 +29,8 @@ This file lists the battles in the game, and attaches them to their lua script a
 * ExplFlag (int): Unknown purpose, but it's set to 0 for Exploration battles, and 5 otherwise.
 * _Value22_ (int): Unknown
 * AP: AP provided to the player each turn.
-* Value24-27: Unknown
+* _Value24_ (int): Unknown. It appears to always be 100.
+* _Value25-27_ (int): Unknown. They appear as 7,3,1 or 3,1,0.
 
 ## Event
 
