@@ -14,9 +14,15 @@ This file lists the battles in the game, and attaches them to their lua script a
 * MbeFile (string): An mbe file giving battle details
 * LuaFile (string): A lua file supplying logic for the battle.
 * Value5 (int): Unknown
-* WinTextID (int): The ID of the victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
-* LoseTextID (int): The ID of the defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
-* Value8-19: Unknown
+* Win1ID (int): The ID of the 1st victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Lose1ID (int): The ID of the 1st defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Win2ID (int): The ID of the 2nd victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Lose2ID (int): The ID of the 2nd defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Win3ID (int): The ID of the 3rd victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Lose3ID (int): The ID of the 3rd defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Win4ID (int): The ID of the 4th victory condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Lose4ID (int): The ID of the 4th defeat condition text to show. The conditions are listed in battle_win_lose_conditions.mbe.
+* Value14-19: Unknown
 * BPGain (int): The amount of BP gained from completing this battle.
 * ExplFlag (int): Unknown purpose, but it's set to 0 for Exploration battles, and 5 otherwise.
 * Value22-27: Unknown
