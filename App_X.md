@@ -3,7 +3,7 @@
 ## Event
 
 ### Event Info
-** Example: event_info_s00_0_00.mbe**
+**Example: event_info_s00_0_00.mbe**
 
 This file lists the lua files that the route is responsible for, and links them to certain critical information.
 
