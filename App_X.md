@@ -12,10 +12,18 @@ This file lists the placement of all units, and defines the playable area.
 * PlaceID: The byte referencing this entry, bound to a tile or tiles on the map.
 * DefaultUnitID: If the entry does not use the lottery system, this value states the unit to use. Otherwise, it's -1.
 * _Value3_ (int): Unknown. Appears to always be -1.
-* LotteryID (int): The ID referencing zero to many entries in the lottery. Set to -1 if DefaultUnitID is set.
+* LotteryID (int): The ID referencing zero to many entries in the lottery. Set to -1 if DefaultUnitID is set. Otherwise, it should equal the PlaceID.
 * TurnBeginMove (int): The turn this unit starts to move. Set to -1 if the unit is a friendly.
 * TurnsReinforce (int): The number of turns reinforcements of this unit's type will spawn, including the initial spawn of the unit. Set to -1 if the unit is a friendly.
 * DefendID (int): A special flag that states that this unit must be protected at all costs. When it is not -1, the value is unique.
+
+**LotteryGroupID**
+
+* Index (int): The index of the record. They are listed in ascending order.
+* PlaceID (int): The LotteryID referenced by an entry in the PlaceID table. 
+* UnitID (int): The Unit assigned by the lottery if this entry is selected.
+* _Value4_ (int): Unknown. Appears to always be 1.
+* _Value5_ (int): Unknown. Appears to always be -1.
 
 ### Battle ID
 **Example: battle_id**
