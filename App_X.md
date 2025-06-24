@@ -31,9 +31,9 @@ This file lists the placement of all units, and defines the playable area.
 This file lists the battles in the game, and attaches them to their lua script and details file.
 
 * ID (int): The battle ID.
-* _Value2_ (int): Unknown.
+* MapID (int): The ID of the battlefield map.
 * PlayerMovesFirst (boolean): If set to 1, the player acts first. Otherwise, the enemy does.
-* _Value4_ (int): Unknown
+* SkipID (int): The SkipID of the battle. Any battle completed with a SkipID makes any battle with that SkipID skippable. Battles with SkipID -1 cannot be skipped.
 * MbeFile (string): An mbe file giving battle details
 * LuaFile (string): A lua file supplying logic for the battle.
 * _Value5_ (int): Unknown
