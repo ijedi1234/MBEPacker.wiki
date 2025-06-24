@@ -2,6 +2,21 @@
 
 ## Battle
 
+### Battle Positions
+**Example: bp_r00_mdbt01_a.mbe**
+
+This file lists the placement of all units, and defines the playable area.
+
+**PlaceID**
+
+PlaceID: The byte referencing this entry, bound to a tile or tiles on the map.
+DefaultUnitID: If the entry does not use the lottery system, this value states the unit to use. Otherwise, it's -1.
+_Value3_ (int): Unknown. Appears to always be -1.
+LotteryID (int): The ID referencing zero to many entries in the lottery. Set to -1 if DefaultUnitID is set.
+TurnBeginMove (int): The turn this unit starts to move. Set to -1 if the unit is a friendly.
+TurnsReinforce (int): The number of turns reinforcements of this unit's type will spawn, including the initial spawn of the unit. Set to -1 if the unit is a friendly.
+DefendID (int): A special flag that states that this unit must be protected at all costs. When it is not -1, the value is unique.
+
 ### Battle ID
 **Example: battle_id**
 
